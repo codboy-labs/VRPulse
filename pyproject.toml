@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vrpulse"
+dynamic = ["version"]
+description = "PCVR & Gaming Performance Studio for Windows 10/11 — Shader Cache Cleaner, Session RAM Booster, Live Telemetry & Quest Streaming Advisor."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "codboy-labs" }]
+keywords = ["vr", "pcvr", "steamvr", "meta-quest", "quest-3", "gaming", "optimizer", "shader-cache", "windows"]
+dependencies = [
+    "PySide6>=6.6,<7.0",
+    "psutil>=5.9,<8.0",
+]
+
+[project.scripts]
+vrpulse = "vrpulse.app:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "vrpulse.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["vrpulse*"]
+
+[tool.setuptools.package-data]
+"vrpulse.localization.translations" = ["*.json"]

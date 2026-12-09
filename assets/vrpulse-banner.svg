@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="VRPulse — PCVR and Gaming Optimizer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D1F"/>
+      <stop offset="50%" stop-color="#1E144F"/>
+      <stop offset="100%" stop-color="#073B4C"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#67E8F9" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1040" cy="80" r="190" fill="#38BDF8" fill-opacity="0.10"/>
+  <circle cx="880" cy="330" r="170" fill="#A855F7" fill-opacity="0.14"/>
+
+  <!-- Pulse EKG Wave -->
+  <path d="M 730 205 L 810 205 L 838 145 L 870 255 L 908 105 L 942 230 L 972 175 L 998 205 L 1125 205"
+        fill="none" stroke="url(#neon)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="908" cy="105" r="8" fill="#34D399"/>
+  <circle cx="1125" cy="205" r="7" fill="#38BDF8"/>
+
+  <!-- Left Branding -->
+  <text x="72" y="122" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="74" font-weight="900" letter-spacing="3">VRPULSE</text>
+  <text x="76" y="162" fill="#67E8F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2.5">PCVR &amp; GAMING PERFORMANCE STUDIO • WINDOWS 10 / 11</text>
+  <text x="76" y="204" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="21">Eliminate micro-stutters, clean GPU/VR shader caches &amp; free RAM in one click</text>
+
+  <!-- Feature Pills -->
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="76" y="238" width="166" height="40" rx="20" fill="#0F172A" fill-opacity="0.75" stroke="#38BDF8"/>
+    <text x="159" y="263" fill="#E0F2FE">STEAMVR &amp; QUEST</text>
+
+    <rect x="254" y="238" width="176" height="40" rx="20" fill="#0F172A" fill-opacity="0.75" stroke="#A855F7"/>
+    <text x="342" y="263" fill="#F3E8FF">SHADER CLEANER</text>
+
+    <rect x="442" y="238" width="154" height="40" rx="20" fill="#0F172A" fill-opacity="0.75" stroke="#34D399"/>
+    <text x="519" y="263" fill="#D1FAE5">1-CLICK BOOST</text>
+
+    <rect x="76" y="294" width="210" height="34" rx="17" fill="#38BDF8"/>
+    <text x="181" y="316" fill="#081226">PORTABLE .EXE • MIT</text>
+  </g>
+</svg>
