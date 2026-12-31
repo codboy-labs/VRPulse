@@ -3,10 +3,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/codboy-labs/VRPulse/releases/latest"><img src="https://img.shields.io/github/v/release/codboy-labs/VRPulse?color=7C3AED&label=Download%20VRPulse.exe&style=for-the-badge" alt="Latest Release" /></a>
-  <a href="https://github.com/codboy-labs/VRPulse/actions"><img src="https://img.shields.io/github/actions/workflow/status/codboy-labs/VRPulse/ci-release.yml?style=for-the-badge&label=Build%20%26%20Tests" alt="CI Status" /></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows" alt="Windows 10/11" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-34D399?style=for-the-badge" alt="MIT License" /></a>
+  <a href="https://github.com/codboy-labs/VRPulse/releases/latest"><img src="https://img.shields.io/github/v/release/codboy-labs/VRPulse?style=flat-square&label=Download%20VRPulse.exe" alt="Latest Release" /></a>
+  <a href="https://github.com/codboy-labs/VRPulse/releases/latest"><img src="https://img.shields.io/github/downloads/codboy-labs/VRPulse/total?style=flat-square&label=downloads" alt="Downloads" /></a>
+  <a href="https://github.com/codboy-labs/VRPulse/actions"><img src="https://img.shields.io/github/actions/workflow/status/codboy-labs/VRPulse/ci-release.yml?style=flat-square&label=Build%20%26%20Tests" alt="CI Status" /></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11" />
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/codboy-labs/VRPulse?style=flat-square" alt="MIT License" /></a>
+  <a href="https://github.com/codboy-labs/VRPulse/stargazers"><img src="https://img.shields.io/github/stars/codboy-labs/VRPulse?style=flat-square&label=stars" alt="Stars" /></a>
+  <a href="https://github.com/codboy-labs/VRPulse/network/members"><img src="https://img.shields.io/github/forks/codboy-labs/VRPulse?style=flat-square&label=forks" alt="Forks" /></a>
+</p>
+
+<p align="center">
+  ⬇️ <a href="https://github.com/codboy-labs/VRPulse/releases/latest"><strong>Скачать VRPulse.exe</strong></a> — Python не требуется
+  &nbsp;·&nbsp; ⭐ <a href="https://github.com/codboy-labs/VRPulse"><strong>Star</strong></a>, если помогло
 </p>
 
 <p align="center">🇷🇺 Русский &nbsp;|&nbsp; <a href="README.en.md">🇬🇧 English</a></p>
